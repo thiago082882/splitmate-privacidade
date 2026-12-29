@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — SplitMate</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f8fb; --fg:#132033; --muted:#51627d; --card:#fff; --line:#dde3ed; --accent:#0f766e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0a1628; --fg:#f0f6ff; --muted:#8ea3c3; --card:#0f1d35; --line:#263855; --accent:#5eead4; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 56px; }
+  h1 { line-height:1.2; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  .muted { color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 16px; }
+  a { color:var(--accent); }
+  li { margin:6px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidade do SplitMate</h1>
+<p class="muted">Última atualização: 29 de dezembro de 2026</p>
+
+<p>Esta política explica quais dados o aplicativo SplitMate (pacote <code>com.splitmate</code>) trata, para quê e com quem são compartilhados. O responsável pelo tratamento é <strong>Thiago Costa de Jesus</strong>, contato <strong>thiagocostadejesus2@gmail.com</strong>.</p>
+
+<div class="card">
+<p><strong>Resumo:</strong> não há cadastro, anúncios nem venda de dados. A maior parte fica no seu aparelho. O que você coloca no <em>Modo Evento</em> vai para a nuvem e é visto por quem tiver o código do evento.</p>
+</div>
+
+<h2>1. Dados que ficam no seu aparelho</h2>
+<ul>
+  <li>O nome que você informa para personalizar o app.</li>
+  <li>Despesas, viagens, nomes de participantes, orçamentos, status de pagamento e chave Pix das viagens.</li>
+  <li>O histórico de notificações do app e a lista dos eventos dos quais você participa.</li>
+</ul>
+<p>Esses dados são excluídos do backup automático do Android. Eles são apagados ao limpar os dados do app ou desinstalá-lo.</p>
+
+<h2>2. Dados enviados para a nuvem (Modo Evento)</h2>
+<p>Ao criar ou entrar em um evento, os dados abaixo são armazenados no Google Cloud Firestore (Firebase):</p>
+<ul>
+  <li>Nome do evento, código e orçamento.</li>
+  <li>Nome de quem criou e dos participantes.</li>
+  <li>Gastos: descrição, valor, categoria, data e quem pagou.</li>
+  <li>Um identificador anônimo (Firebase Authentication), usado para que só o criador altere a chave Pix, encerre ou apague o evento.</li>
+  <li>Chave Pix informada para receber (que pode ser CPF, telefone, e-mail ou chave aleatória) e quem marcou o pagamento como feito.</li>
+</ul>
+<p><strong>Qualquer pessoa que tenha o código do evento pode ver esses dados.</strong> Compartilhe o código apenas com o seu grupo e não escreva informações sensíveis nas descrições.</p>
+
+<h2>3. Câmera</h2>
+<p>A câmera é usada somente para ler comprovantes e QR Codes. As imagens são processadas no próprio aparelho com o Google ML Kit; o app não as salva nem as envia.</p>
+
+<h2>4. Dados técnicos coletados por serviços do Google</h2>
+<ul>
+  <li>O ML Kit coleta informações do aparelho e do app, identificadores, métricas de desempenho, configurações de uso e códigos de erro, para diagnóstico e análise de uso.</li>
+  <li>O Firebase pode tratar dados técnicos de conexão, como o endereço IP, para operar e proteger o serviço.</li>
+</ul>
+<p>Saiba mais na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. O Google pode processar dados em servidores fora do Brasil.</p>
+
+<h2>5. Pix</h2>
+<p>O SplitMate apenas gera o QR Code e o texto “Copia e Cola”. Ele não movimenta dinheiro, não acessa sua conta bancária e não confirma se um pagamento foi realizado. Confira sempre o nome do recebedor e o valor no app do seu banco antes de pagar.</p>
+
+<h2>6. Permissões</h2>
+<ul>
+  <li><strong>Câmera:</strong> leitura de comprovantes e QR Codes.</li>
+  <li><strong>Internet:</strong> Modo Evento e serviços do Google.</li>
+  <li><strong>Notificações:</strong> avisos sobre despesas. São opcionais.</li>
+</ul>
+
+<h2>7. Compartilhamento</h2>
+<p>Não vendemos seus dados. Eles são processados pelo Google (Firebase e ML Kit) para o funcionamento do app. Quando você usa “Compartilhar” ou mostra um QR de cobrança, o conteúdo (como nome, viagem, valor e chave Pix) vai para quem você escolher. Dados também podem ser fornecidos quando a lei exigir.</p>
+
+<h2>8. Segurança e retenção</h2>
+<p>A comunicação com os serviços na nuvem é criptografada. Nenhum sistema é totalmente seguro. Os dados de um evento permanecem na nuvem até que o criador o exclua no app ou até atendermos um pedido de exclusão. Desinstalar o app não apaga eventos já salvos na nuvem.</p>
+
+<h2>9. Seus direitos e exclusão de dados</h2>
+<p>Pela LGPD, você pode pedir confirmação, acesso, correção, anonimização, portabilidade ou exclusão dos seus dados, e informações sobre o compartilhamento. Escreva para <strong>thiagocostadejesus2@gmail.com</strong> informando o código do evento e o nome que você usou. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+<h2>10. Crianças</h2>
+<p>O SplitMate não é direcionado a crianças menores de 13 anos.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Alterações serão publicadas nesta página, com a nova data de atualização.</p>
+</main>
+</body>
+</html>
